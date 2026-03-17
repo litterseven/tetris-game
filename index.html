@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>俄罗斯方块</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg glow1"></div>
+  <div class="bg glow2"></div>
+  <main class="app">
+    <section class="panel topbar">
+      <div>
+        <p class="eyebrow">TETRIS MINI</p>
+        <h1>俄罗斯方块</h1>
+        <p class="sub">方向键移动，↑旋转，空格硬降，P 暂停。</p>
+      </div>
+      <button id="startBtn" class="btn primary">开始 / 重开</button>
+    </section>
+    <section class="layout">
+      <div class="panel board-panel">
+        <canvas id="game" width="360" height="720"></canvas>
+      </div>
+      <aside class="panel side-panel">
+        <div class="stat"><span>分数</span><strong id="score">0</strong></div>
+        <div class="stat"><span>消行</span><strong id="lines">0</strong></div>
+        <div class="stat"><span>等级</span><strong id="level">1</strong></div>
+        <div class="next-wrap">
+          <span>下一个</span>
+          <canvas id="next" width="160" height="160"></canvas>
+        </div>
+        <div class="tips">
+          <p>← →：移动</p>
+          <p>↓：加速下落</p>
+          <p>↑：旋转</p>
+          <p>空格：直接落地</p>
+        </div>
+      </aside>
+    </section>
+    <section class="panel footer"><p id="msg">点开始。让方块有序坠落，像被生活教育过一样。</p></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
